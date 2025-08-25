@@ -1,0 +1,74 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #87CEEB; /* Sky Blue background */
+    margin: 0;
+    padding: 0;
+}
+
+.login-box {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: whitesmoke; 
+    box-shadow: 0 0 15px #555;
+    border-radius: 10px;
+    color: #3d1ac7; 
+}
+
+h1 {
+    text-align: center;
+    color:goldenrod; /* Golden color for heading */
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #1e0484;
+    margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 4px;
+}
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+     border: none;
+    border-radius: 4px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background:lightblue; /* Golden button */
+    color: #4169E1; /* Royal Blue text */
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+button:hover {
+    background:#1e0484; /* Slightly darker gold on hover */
+}
+
+p.error {
+    color: #FF6347; /* Tomato red for errors */
+    text-align: center;
+    margin-bottom: 10px;
+}
